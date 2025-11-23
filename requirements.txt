@@ -1,0 +1,16 @@
+# Metadata Tools Suite - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Image Processing
+Pillow>=9.0.0
+
+# Progress Bars
+tqdm>=4.60.0
+
+# Web Framework (for potential future web UI)
+Flask>=2.0.0
+Flask-CORS>=3.0.0
+
+# System Requirements (not pip-installable, must be installed separately):
+# - ffmpeg: For video metadata removal (https://ffmpeg.org/download.html)
+# - exiftool: For advanced metadata viewing/removal (https://exiftool.org/)
